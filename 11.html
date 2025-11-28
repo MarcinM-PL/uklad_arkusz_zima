@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #back{
+            display: flex;
+            flex-direction: column;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10px;
+            align-items: center;
+            width: 250px;
+            border: 4px solid rgba(80, 79, 79, 0.753); 
+            padding: 20px; background-color: rgba(0, 0, 0, 0.877);
+
+        }
+        a{
+            margin: 50px;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            font-size: x-large;
+        }
+        a:hover{
+            transform: scale(1.2);
+        }
+        main{
+            display: flex;
+        }
+        header{
+            background-color: #FDFAAA;
+            color: #5BBB77;
+            padding: 10px;
+            border: 1px solid black ;
+        }
+        #left{
+            background-color: #FFA6A6;
+            width: 79%;
+            height: 600px;
+            border: 1px solid black ;
+            margin-top: 15px;
+            margin-bottom: 15px;
+            margin-right: 0;
+            margin-left: 0;
+        }
+        #right{
+            background: linear-gradient(to bottom , #FDFAAA, #5BBB77);
+            width: 21%;
+            height: 630px;
+            border: 1px solid black ;
+        }
+        footer{
+            background-color: #5BBB77;
+            color: #FFF555;
+            font-weight: 120%;
+            padding: 15px;
+            border: 1px solid black;
+        }
+
+
+    </style>
+</head>
+<body>
+    <a href="index.html"><div id="back">powrót</div></a>
+    <header>
+        <h1>nagłówek</h1>
+    </header>
+    <main>
+        <section id="left">
+            <h2>lewa sekcja</h2>
+        </section>
+        <section id="right">
+            <h2>prawa sekcja</h2>
+        </section>
+    </main>
+    <footer>
+        <h2>stopka</h2>
+    </footer>  
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="PL">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        #back{
+            display: flex;
+            flex-direction: column;
+            margin-left: auto;
+            margin-right: auto;
+            margin-top: 10px;
+            align-items: center;
+            width: 250px;
+            border: 4px solid rgba(80, 79, 79, 0.753); 
+            padding: 20px; background-color: rgba(0, 0, 0, 0.877);
+
+        }
+        a{
+            margin: 50px;
+            color: rgb(255, 255, 255);
+            text-decoration: none;
+            font-size: x-large;
+        }
+        a:hover{
+            transform: scale(1.2);
+        }
+        header,footer{
+            background-color: indigo;
+            color: white;
+            padding: 10px;
+            text-align: center;
+            border: 1px solid black;
+        }
+        #napis{
+            background-color: blueviolet;
+            padding: 10px;
+            text-align: right;
+            border: 1px solid black;
+
+        }
+        #one,#three{
+            background-color: lavender;
+            height: 500px;
+            border: 1px solid black;
+        }
+        #one{
+            width: 25%;
+        }
+        #three{
+            width: 35%;
+        }
+        #two{
+            background-color: ghostwhite;
+            text-align: center;
+            height: 500px;
+            width: 40%;
+            border: 1px solid black;
+        }
+        main{
+            display: flex
+            
+        }
+
+
+
+    </style>
+</head>
+<body>
+    <a href="index.html"><div id="back">powrót</div></a>  
+    <header>
+        <h1>nagłówkowy</h1>
+    </header> 
+    <section id="napis">
+        <h2>sekcja z napisem</h2>
+    </section>
+    <main>
+        <section id="one">
+            <h2>sekcja jedna</h2>
+        </section>
+        <section id="two">
+            <h2>sekcja druga</h2>
+        </section>
+        <section id="three">
+            <h2>sekcja trzecia</h2>
+        </section>
+    </main>
+    <footer>
+        <h2>stopka</h2>
+    </footer>
+</body>
+</html>
